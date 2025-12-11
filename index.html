@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bankshield Global S.L. — Ciberseguridad para la banca</title>
+  <meta name="description" content="Bankshield Global S.L. — Ciberseguridad especializada para bancos y fintech. SOC 24/7, pentesting, Threat Intelligence e I+D." />
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo"><img src="./img/logo.png" alt="Logo" style="width:100%;height:100%;object-fit:cover;border-radius:10px" /></div>
+        <div>
+          <h1>Bankshield Global S.L.</h1>
+          <div class="muted" style="font-size:13px">Ciberseguridad especializada para banca y fintech</div>
+        </div>
+      </div>
+
+      <nav aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#propuesta">Propuesta de valor</a>
+        <a href="#contacto" class="cta">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobileMenu">Menú</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card">
+          <div class="eyebrow">SOC 24/7 · Cumplimiento · I+D</div>
+          <h2>Protegemos los activos digitales de bancos y fintech</h2>
+          <p class="lead">Bankshield combina experiencia técnica, monitorización continua y soluciones basadas en IA para anticipar y neutralizar amenazas dirigidas al sector financiero.</p>
+
+          <div class="features">
+            <div class="feature">
+              <h4>Pentesting & Red Team</h4>
+              <div class="muted">Simulamos ataques reales para cerrar brechas críticas.</div>
+            </div>
+            <div class="feature">
+              <h4>SOC & Monitorización</h4>
+              <div class="muted">Vigilancia 24/7 con respuesta inmediata ante incidentes.</div>
+            </div>
+            <div class="feature">
+              <h4>Threat Intelligence</h4>
+              <div class="muted">Análisis proactivo de amenazas y actores relevantes.</div>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="muted">Empleados</div>
+              <strong>281</strong>
+            </div>
+            <div class="stat">
+              <div class="muted">Clientes SOC</div>
+              <strong>30+</strong>
+            </div>
+            <div class="stat">
+              <div class="muted">Países</div>
+              <strong>6</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3>Contacto rápido</h3>
+            <p class="muted">¿Quieres una auditoría o una demo? Rellena el formulario y te contactamos.</p>
+            <form id="contactForm" onsubmit="return submitForm(event)">
+              <input type="text" id="name" placeholder="Nombre" required />
+              <input type="email" id="email" placeholder="Correo electrónico" required />
+              <input type="text" id="company" placeholder="Empresa" />
+              <textarea id="message" rows="4" placeholder="Mensaje" required></textarea>
+              <button type="submit">Enviar solicitud</button>
+              <div id="formMsg" style="display:none;margin-top:8px;font-size:14px"></div>
+            </form>
+
+            <hr style="margin:16px 0;border:none;border-top:1px solid #eef2f6" />
+            <div style="font-size:13px" class="muted">
+              <strong>Oficinas:</strong><br/>Sede corporativa y sede técnica · Operamos en Europa y Latinoamérica
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="servicios" style="margin-top:22px">
+        <h3>Servicios</h3>
+        <div class="grid">
+          <article class="service">
+            <h3>Pentesting & Red Team</h3>
+            <div class="muted">Evaluaciones controladas (web, infra, aplicaciones móviles) y ejercicios Red Team para medir la resistencia real.</div>
+          </article>
+          <article class="service">
+            <h3>SOC como servicio</h3>
+            <div class="muted">Monitorización 24/7, detección y respuesta a incidentes con SLAs definidos.</div>
+          </article>
+          <article class="service">
+            <h3>Threat Intelligence</h3>
+            <div class="muted">Análisis de actores, campañas y filtraciones orientadas al sector financiero.</div>
+          </article>
+          <article class="service">
+            <h3>I+D e Innovación</h3>
+            <div class="muted">Herramientas propias basadas en IA y automatización para detección temprana y reducción de falsos positivos.</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="propuesta" style="margin-top:22px">
+        <h3>Propuesta de valor</h3>
+        <div class="card">
+          <p class="muted">Bankshield ofrece protección integral especializada en banca digital: experiencia sectorial, cumplimiento normativo (PSD2, PCI-DSS, GDPR), servicios recurrentes y soluciones a medida con soporte técnico senior.</p>
+        </div>
+      </section>
+
+      <section id="equipo" style="margin-top:22px">
+        <h3>Equipo & Operaciones</h3>
+        <div class="card">
+          <p class="muted">281 profesionales distribuidos en Pentesting, SOC, Threat Intelligence e I+D. Combinamos experiencia, formación continua y certificaciones (OSCP, CISM...) para ofrecer un servicio de máxima calidad.</p>
+
+          <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:200px" class="service">
+              <h4>Responsabilidad</h4>
+              <div class="muted">Integridad, confidencialidad y transparencia en cada proyecto.</div>
+            </div>
+            <div style="flex:1;min-width:200px" class="service">
+              <h4>Innovación</h4>
+              <div class="muted">Inversión continua en I+D para anticipar amenazas emergentes.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:22px">
+        <h3>Recursos</h3>
+        <div class="card">
+          <p class="muted">Proceso de trabajo en cinco fases: análisis, planificación, ejecución, documentación y cierre. Ofrecemos informes técnicos y ejecutivos, formaciones y simulacros de respuesta a incidentes.</p>
+        </div>
+      </section>
+
+      <section id="contacto" style="margin-top:22px">
+        <h3>Contacto</h3>
+        <div class="grid">
+          <div class="card">
+            <h4>Oficina central</h4>
+            <p class="muted">Dirección ficticia · Ciudad · País<br/>Tel: +34 900 000 000<br/>Email: info@bankshield.example</p>
+            <a href="#" class="small">Política de privacidad</a>
+          </div>
+
+          <div class="card">
+            <h4>Solicita una demo</h4>
+            <p class="muted">Ofrecemos demos técnicas y pilotos controlados para clientes interesados.</p>
+            <a class="pill" href="#contacto" style="margin-top:10px;display:inline-block">Solicitar demo</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <strong>Bankshield Global S.L.</strong> — Trabajo de clase · Grupo 9</div>
+      <div class="muted">Diseño sencillo — HTML, CSS y JavaScript</div>
+    </footer>
+  </div>
+</body>
+</html>
